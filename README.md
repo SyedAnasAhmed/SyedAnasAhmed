@@ -1,36 +1,80 @@
-<h1 align="center">Hi 👋, I'm Syed Anas Ahmed.</h1>
-<h3 align="center">A passionate Software Engineer from Pakistan</h3>
-<img  align="right" alt="Coding" width="400" src="https://t4.ftcdn.net/jpg/03/13/40/45/240_F_313404541_e9YZ3pht6oEEkMXuhxTboqXA2B2ShNnC.jpg" >
+<h1 align="center">Syed Anas Ahmed</h1>
+<h3 align="center">Full-stack software engineer · Karachi</h3>
 
-
-
-- 🔭 I’m currently working on **MERN stack**
-
-- 🌱 I’m currently learning **Java and Spring Boot**
-
-- 💬 Ask me about **ReactJS, NodeJS, ExpressJS, MongoDB, Java, MySQL**
-
-- 📫 How to reach me : **syedanasahmed412@gmail.com**
-
-- 📄 Have a look at my resume [https://drive.google.com/file/d/1wYvp9lZpv2iCwyisKiNh0sLYPTHC3Sa3/view?usp=sharing](https://drive.google.com/file/d/1wYvp9lZpv2iCwyisKiNh0sLYPTHC3Sa3/view?usp=sharing)
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/syed-anas-ahmed-0211aa249/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="syed anas ahmed" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/27177597" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="27177597" height="30" width="40" /></a>
-<a href="https://www.behance.net/syedanas ahmed" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/behance.svg" alt="syed anas ahmed" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/syedanasahmed" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="syed anas ahmed" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/syedanasahmed" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="syed anas ahmed" height="30" width="40" /></a>
+<p align="center">
+  I build web products end to end, and I'm studying the systems underneath them.<br/>
+  Software Engineer at <b>Salsoft Technologies</b> · MS Computer Science at <b>IBA Karachi</b>
 </p>
 
-![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=Syedanasahmed)
+<p align="center">
+  <a href="https://syedanasahmed-portfolio.vercel.app/">Portfolio</a> ·
+  <a href="https://drive.google.com/file/d/1_zL9ll3p2xKhrUDBNdw7YDZq5mFBxodW/view">Resume</a> ·
+  <a href="https://www.linkedin.com/in/syedanasahmed412/">LinkedIn</a> ·
+  <a href="mailto:syedanasahmed412@gmail.com">syedanasahmed412@gmail.com</a>
+</p>
 
+---
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a>  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> </p>
+## Now
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=syedanasahmed&show_icons=true&locale=en&layout=compact" alt="syedanasahmed" /></p>
+- **Building** full-stack product features at Salsoft: e-commerce systems, backend services, and AI integrations.
+- **Studying** MS Computer Science at IBA Karachi (started August 2026). Current work includes distributed systems and a literature review on approximate nearest neighbor search (LSH, HNSW, NSG, IVF, product quantization).
+- **Going deeper** on backend engineering, Java and Spring Boot, databases, and how generative AI belongs inside real products.
+- **Open to** full-stack, backend, and AI engineering roles, including international remote teams.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=syedanasahmed&show_icons=true&locale=en" alt="syedanasahmed" /></p>
+Most of my day-to-day work lives in private client repositories. The projects below are the public record.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=syedanasahmed&" alt="syedanasahmed" /></p>
+## Background
+
+BS Computer Science, Dawood University of Engineering and Technology (2025). About two years of professional engineering across product work, enterprise integration, and applied AI.
+
+| | |
+| --- | --- |
+| **Salsoft Technologies** | Current. Full-stack engineering, e-commerce, backend development, AI integrations. |
+| **Kodexo Labs** | Applied AI: retrieval-augmented generation, FastAPI, vector databases. |
+| **Avanza Solutions** | Software engineering on client systems. |
+| **EvantageSoft** | Enterprise integration with WSO2 Micro Integrator. |
+| **Mean3** | React and React Native. |
+
+I like understanding why a design exists before using it. Coursework and side study currently sit around consistency and replication, database internals, search, and turning model APIs into product features.
+
+## Selected work
+
+| Project | What it is |
+| --- | --- |
+| [Portfolio](https://github.com/SyedAnasAhmed/Portfolio) | Personal site in TypeScript. [Live](https://syedanasahmed-portfolio.vercel.app/) |
+| [e-commerce-mern](https://github.com/SyedAnasAhmed/e-commerce-mern) | Commerce app on the MERN stack. |
+| [Book-Store-MERN](https://github.com/SyedAnasAhmed/Book-Store-MERN) | Bookstore app. [Live](https://book-store-mern-hazel.vercel.app) |
+| [React-attendanceapp](https://github.com/SyedAnasAhmed/React-attendanceapp) | Attendance portal with auth, a student view, and an admin dashboard. React and Firebase. |
+| [AI_IMAGE_GENEREATOR-MERN](https://github.com/SyedAnasAhmed/AI_IMAGE_GENEREATOR-MERN) | Image generation app on the MERN stack. |
+| [currencyapp](https://github.com/SyedAnasAhmed/currencyapp) | Currency application in JavaScript. |
+| [nextjs-dashboard](https://github.com/SyedAnasAhmed/nextjs-dashboard) | Dashboard built with Next.js. |
+| [PDC-Assignment](https://github.com/SyedAnasAhmed/PDC-Assignment) | Parallel computing coursework: naive and tiled matrix multiplication in WGSL. |
+
+Earlier public repos are React, HTML, and Java practice from 2023–2024. Useful as a learning trail, not as the current picture of my work.
+
+## Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,express,python,fastapi,java,spring,mongodb,mysql,firebase,git&perline=14" alt="TypeScript, JavaScript, React, Next.js, Node.js, Express, Python, FastAPI, Java, Spring, MongoDB, MySQL, Firebase, Git" />
+</p>
+
+React Native, REST APIs, vector search, and WSO2 Micro Integrator sit alongside the icons above. I use AI-assisted development daily and care more about the system I'm shipping than the tool that wrote a draft.
+
+## Elsewhere
+
+<p>
+  <a href="https://www.linkedin.com/in/syedanasahmed412/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://syedanasahmed-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-111111?style=flat&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://drive.google.com/file/d/1_zL9ll3p2xKhrUDBNdw7YDZq5mFBxodW/view"><img src="https://img.shields.io/badge/Resume-4285F4?style=flat&logo=googledrive&logoColor=white" alt="Resume" /></a>
+  <a href="https://stackoverflow.com/users/27177597"><img src="https://img.shields.io/badge/Stack_Overflow-F58025?style=flat&logo=stackoverflow&logoColor=white" alt="Stack Overflow" /></a>
+  <a href="https://leetcode.com/syedanasahmed"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="https://www.hackerrank.com/syedanasahmed"><img src="https://img.shields.io/badge/HackerRank-00EA64?style=flat&logo=hackerrank&logoColor=white" alt="HackerRank" /></a>
+</p>
+
+## GitHub
+
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SyedAnasAhmed&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SyedAnasAhmed&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Most used languages" />
+</p>
