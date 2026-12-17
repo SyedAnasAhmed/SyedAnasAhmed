@@ -3,7 +3,7 @@
 
 <p align="center">
   Full-time software engineer at <b>Salsoft Technologies</b>, building product software across the stack.<br/>
-  Also an MS Computer Science student at <b>IBA Karachi</b>, studying for a deeper foundation than day-to-day delivery alone provides.
+  Also an MS Computer Science student, studying for a deeper foundation than day-to-day delivery alone provides.
 </p>
 
 <p align="center">
